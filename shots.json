@@ -1,0 +1,6 @@
+[
+  { "name": "1-observatory.jpg", "query": "?shot=play&scene=0" },
+  { "name": "2-bookshop.jpg", "query": "?shot=hint&scene=1" },
+  { "name": "3-harbour.jpg", "query": "?shot=play&scene=2" },
+  { "name": "4-title.jpg", "query": "?shot=title&scene=0" }
+]
